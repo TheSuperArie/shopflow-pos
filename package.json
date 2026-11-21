@@ -16,7 +16,7 @@
     "security": "npm run security:policy && npm run security:test && npm run security:audit"
   },
   "dependencies": {
-    "@base44/sdk": "^0.8.59",
+    "@base44/sdk": "^0.8.63",
     "@base44/vite-plugin": "^1.0.52",
     "@hello-pangea/dnd": "^17.0.0",
     "@radix-ui/react-accordion": "^1.2.3",
